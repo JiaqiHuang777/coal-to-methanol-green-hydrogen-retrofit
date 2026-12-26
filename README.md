@@ -1,7 +1,7 @@
 # Coal-to-methanol retrofit with electrolytic green hydrogen and oxygen
 
 Annual capacity and dispatch model, input data and plotting scripts for the study
-*Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potentials for near-zero emission, production improvement and water saving*.
+*Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potential for near-zero emissions, output expansion, and water saving*.
 
 | Folder | Content |
 |---|---|

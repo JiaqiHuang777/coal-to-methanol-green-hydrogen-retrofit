@@ -1,0 +1,534 @@
+{
+ "unit": "kg CO2e/t methanol",
+ "note": "Whole numbers; node balances can differ by 1 because of rounding.",
+ "scenarios": {
+  "S0": {
+   "nodes": [
+    "Atmosphere",
+    "Coal",
+    "Gasification and shift",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 74
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "carbon in coal",
+     "value": 3126
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 3126
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1551
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "CO2 from Rectisol",
+     "value": 1221
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "Claus tail gas",
+     "value": 354
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Atmosphere",
+     "flow": "purge and fuel gas",
+     "value": 178
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    }
+   ]
+  },
+  "S0+CCS": {
+   "nodes": [
+    "Atmosphere",
+    "CO2 capture and compression",
+    "Coal",
+    "Gasification and shift",
+    "Geological storage",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 74
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "carbon in coal",
+     "value": 3126
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 3126
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1551
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "CO2 from Rectisol",
+     "value": 1221
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "Claus tail gas",
+     "value": 354
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "CO2 capture and compression",
+     "flow": "purge and fuel gas",
+     "value": 178
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Geological storage",
+     "flow": "CO2 stored",
+     "value": 1716
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Atmosphere",
+     "flow": "capture vent",
+     "value": 37
+    }
+   ]
+  },
+  "S1": {
+   "nodes": [
+    "Atmosphere",
+    "Coal",
+    "Gasification and shift",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 74
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "carbon in coal",
+     "value": 3126
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 3126
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1551
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "CO2 from Rectisol",
+     "value": 1221
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "Claus tail gas",
+     "value": 354
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Atmosphere",
+     "flow": "purge and fuel gas",
+     "value": 178
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    }
+   ]
+  },
+  "S2": {
+   "nodes": [
+    "Atmosphere",
+    "Coal",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 39
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "carbon in coal",
+     "value": 1631
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 1631
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1473
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "CO2 from Rectisol",
+     "value": 140
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "Claus tail gas",
+     "value": 18
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Atmosphere",
+     "flow": "purge and fuel gas",
+     "value": 100
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    }
+   ]
+  },
+  "S3": {
+   "nodes": [
+    "Atmosphere",
+    "Coal",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 39
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "carbon in coal",
+     "value": 1631
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 1631
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1473
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "CO2 from Rectisol",
+     "value": 140
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "Claus tail gas",
+     "value": 18
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Atmosphere",
+     "flow": "purge and fuel gas",
+     "value": 100
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    }
+   ]
+  },
+  "S4": {
+   "nodes": [
+    "Atmosphere",
+    "Coal",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 66
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "carbon in coal",
+     "value": 1552
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 1552
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1402
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "CO2 reused",
+     "value": 116
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "CO2 from Rectisol",
+     "value": 17
+    },
+    {
+     "source": "Rectisol",
+     "target": "Atmosphere",
+     "flow": "Claus tail gas",
+     "value": 17
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Atmosphere",
+     "flow": "purge and fuel gas",
+     "value": 144
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    }
+   ]
+  },
+  "S5": {
+   "nodes": [
+    "Atmosphere",
+    "CO2 capture and compression",
+    "Coal",
+    "Gasification",
+    "Geological storage",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "carbon in coal",
+     "value": 1631
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 1631
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1473
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "CO2 from Rectisol",
+     "value": 140
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "Claus tail gas",
+     "value": 18
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "CO2 capture and compression",
+     "flow": "purge and fuel gas",
+     "value": 100
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Geological storage",
+     "flow": "CO2 stored",
+     "value": 247
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Atmosphere",
+     "flow": "capture vent",
+     "value": 12
+    }
+   ]
+  },
+  "S6": {
+   "nodes": [
+    "Atmosphere",
+    "CO2 capture and compression",
+    "Coal",
+    "Gasification",
+    "Geological storage",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Atmosphere",
+     "flow": "coal burned for drying and steam",
+     "value": 29
+    },
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "carbon in coal",
+     "value": 1552
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "carbon in syngas",
+     "value": 1552
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "carbon in clean syngas",
+     "value": 1402
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "CO2 reused",
+     "value": 116
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "CO2 from Rectisol",
+     "value": 17
+    },
+    {
+     "source": "Rectisol",
+     "target": "CO2 capture and compression",
+     "flow": "Claus tail gas",
+     "value": 17
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "CO2 capture and compression",
+     "flow": "purge and fuel gas",
+     "value": 144
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "carbon in methanol",
+     "value": 1373
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Geological storage",
+     "flow": "CO2 stored",
+     "value": 168
+    },
+    {
+     "source": "CO2 capture and compression",
+     "target": "Atmosphere",
+     "flow": "capture vent",
+     "value": 10
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,120 @@
+﻿scenario,source,target,flow,value (GJ/t methanol)
+S0,Coal,Gasification and shift,chemical exergy of coal,35.55361
+S0,Grid electricity,Air separation,electricity,0.8921
+S0,Grid electricity,Gasification and shift,electricity,0.74568
+S0,Grid electricity,Rectisol,electricity,0.87897
+S0,Grid electricity,Synthesis and distillation,electricity,0.44049
+S0,Air separation,Gasification and shift,oxygen,0.11825
+S0,Gasification and shift,Rectisol,syngas,25.88935
+S0,Rectisol,Synthesis and distillation,clean syngas,24.78969
+S0,Synthesis and distillation,Methanol,methanol,22.40809
+S0,Air separation,Exergy loss,loss,0.77385
+S0,Gasification and shift,Exergy loss,loss,10.5282
+S0,Rectisol,Exergy loss,loss,1.97863
+S0,Synthesis and distillation,Exergy loss,loss,2.82209
+S0+CCS,Coal,Gasification and shift,chemical exergy of coal,35.55361
+S0+CCS,Grid electricity,Air separation,electricity,0.95519
+S0+CCS,Grid electricity,Gasification and shift,electricity,0.72633
+S0+CCS,Grid electricity,Rectisol and CO2 capture,electricity,2.12368
+S0+CCS,Grid electricity,Synthesis and distillation,electricity,0.43478
+S0+CCS,Air separation,Gasification and shift,oxygen,0.11825
+S0+CCS,Air separation,Rectisol and CO2 capture,oxygen,0.00836
+S0+CCS,Gasification and shift,Rectisol and CO2 capture,syngas,25.88935
+S0+CCS,Rectisol and CO2 capture,Synthesis and distillation,clean syngas,24.78969
+S0+CCS,Rectisol and CO2 capture,CO2 storage,CO2 stored,1.23624
+S0+CCS,Synthesis and distillation,Methanol,methanol,22.40809
+S0+CCS,Air separation,Exergy loss,loss,0.82857
+S0+CCS,Gasification and shift,Exergy loss,loss,10.50885
+S0+CCS,Rectisol and CO2 capture,Exergy loss,loss,1.99546
+S0+CCS,Synthesis and distillation,Exergy loss,loss,2.81638
+S1,Coal,Gasification and shift,chemical exergy of coal,35.55361
+S1,Wind and PV electricity,Air separation,electricity,0.8921
+S1,Wind and PV electricity,Gasification and shift,electricity,0.74568
+S1,Wind and PV electricity,Rectisol,electricity,0.87897
+S1,Wind and PV electricity,Synthesis and distillation,electricity,0.44049
+S1,Air separation,Gasification and shift,oxygen,0.11825
+S1,Gasification and shift,Rectisol,syngas,25.88935
+S1,Rectisol,Synthesis and distillation,clean syngas,24.78969
+S1,Synthesis and distillation,Methanol,methanol,22.40809
+S1,Air separation,Exergy loss,loss,0.77385
+S1,Gasification and shift,Exergy loss,loss,10.5282
+S1,Rectisol,Exergy loss,loss,1.97863
+S1,Synthesis and distillation,Exergy loss,loss,2.82209
+S2,Coal,Gasification,chemical exergy of coal,18.55283
+S2,Wind and PV electricity,Air separation,electricity,0.46555
+S2,Wind and PV electricity,Gasification,electricity,0.53948
+S2,Wind and PV electricity,Rectisol,electricity,0.34655
+S2,Wind and PV electricity,Synthesis and distillation,electricity,0.47906
+S2,Wind and PV electricity,Electrolyzer,electricity,18.29372
+S2,Air separation,Gasification,oxygen,0.06171
+S2,Electrolyzer,Synthesis and distillation,hydrogen,10.70431
+S2,Gasification,Rectisol,syngas,13.77823
+S2,Rectisol,Synthesis and distillation,clean syngas,13.57198
+S2,Synthesis and distillation,Methanol,methanol,22.40809
+S2,Air separation,Exergy loss,loss,0.40384
+S2,Gasification,Exergy loss,loss,5.37579
+S2,Rectisol,Exergy loss,loss,0.55279
+S2,Synthesis and distillation,Exergy loss,loss,2.34726
+S2,Electrolyzer,Exergy loss,loss,7.58941
+S3,Coal,Gasification,chemical exergy of coal,18.55283
+S3,Wind and PV electricity,Gasification,electricity,0.41464
+S3,Wind and PV electricity,Rectisol,electricity,0.34735
+S3,Wind and PV electricity,Synthesis and distillation,electricity,0.48016
+S3,Wind and PV electricity,Electrolyzer,electricity,18.29372
+S3,Electrolyzer,Gasification,oxygen,0.06171
+S3,Electrolyzer,Synthesis and distillation,hydrogen,10.70431
+S3,Gasification,Rectisol,syngas,13.77823
+S3,Rectisol,Synthesis and distillation,clean syngas,13.57198
+S3,Synthesis and distillation,Methanol,methanol,22.40809
+S3,Gasification,Exergy loss,loss,5.25095
+S3,Rectisol,Exergy loss,loss,0.55359
+S3,Synthesis and distillation,Exergy loss,loss,2.34837
+S3,Electrolyzer,Exergy loss,loss,7.5277
+S4,Coal,Gasification,chemical exergy of coal,17.98143
+S4,Wind and PV electricity,Gasification,electricity,0.39557
+S4,Wind and PV electricity,Rectisol,electricity,0.35972
+S4,Wind and PV electricity,Synthesis and distillation,electricity,0.56544
+S4,Wind and PV electricity,Electrolyzer,electricity,19.52196
+S4,Electrolyzer,Gasification,oxygen,0.0587
+S4,Electrolyzer,Synthesis and distillation,hydrogen,11.423
+S4,Gasification,Rectisol,syngas,13.10842
+S4,Rectisol,Synthesis and distillation,clean syngas,12.91006
+S4,Rectisol,Synthesis and distillation,CO2 reused,0.05237
+S4,Synthesis and distillation,Methanol,methanol,22.40809
+S4,Gasification,Exergy loss,loss,5.32728
+S4,Rectisol,Exergy loss,loss,0.50571
+S4,Synthesis and distillation,Exergy loss,loss,2.54277
+S4,Electrolyzer,Exergy loss,loss,8.04026
+S5,Coal,Gasification,chemical exergy of coal,18.12141
+S5,Wind and PV electricity,Gasification,electricity,0.81465
+S5,Wind and PV electricity,Rectisol and CO2 capture,electricity,0.54997
+S5,Wind and PV electricity,Synthesis and distillation,electricity,0.45526
+S5,Wind and PV electricity,Electrolyzer,electricity,18.29372
+S5,Electrolyzer,Gasification,oxygen,0.06171
+S5,Electrolyzer,Rectisol and CO2 capture,oxygen,0.00572
+S5,Electrolyzer,Synthesis and distillation,hydrogen,10.70431
+S5,Gasification,Rectisol and CO2 capture,syngas,13.77521
+S5,Rectisol and CO2 capture,Synthesis and distillation,clean syngas,13.57198
+S5,Rectisol and CO2 capture,CO2 storage,CO2 stored,0.17794
+S5,Synthesis and distillation,Methanol,methanol,22.40809
+S5,Gasification,Exergy loss,loss,5.22256
+S5,Rectisol and CO2 capture,Exergy loss,loss,0.58098
+S5,Synthesis and distillation,Exergy loss,loss,2.32346
+S5,Electrolyzer,Exergy loss,loss,7.52198
+S6,Coal,Gasification,chemical exergy of coal,17.57106
+S6,Wind and PV electricity,Gasification,electricity,0.78728
+S6,Wind and PV electricity,Rectisol and CO2 capture,electricity,0.48731
+S6,Wind and PV electricity,Synthesis and distillation,electricity,0.53901
+S6,Wind and PV electricity,Electrolyzer,electricity,19.52196
+S6,Electrolyzer,Gasification,oxygen,0.0587
+S6,Electrolyzer,Rectisol and CO2 capture,oxygen,0.00692
+S6,Electrolyzer,Synthesis and distillation,hydrogen,11.423
+S6,Gasification,Rectisol and CO2 capture,syngas,13.10556
+S6,Rectisol and CO2 capture,Synthesis and distillation,clean syngas,12.91006
+S6,Rectisol and CO2 capture,Synthesis and distillation,CO2 reused,0.05237
+S6,Rectisol and CO2 capture,CO2 storage,CO2 stored,0.12103
+S6,Synthesis and distillation,Methanol,methanol,22.40809
+S6,Gasification,Exergy loss,loss,5.31149
+S6,Rectisol and CO2 capture,Exergy loss,loss,0.51632
+S6,Synthesis and distillation,Exergy loss,loss,2.51635
+S6,Electrolyzer,Exergy loss,loss,8.03335

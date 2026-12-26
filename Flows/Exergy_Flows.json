@@ -1,0 +1,836 @@
+{
+ "unit": "GJ/t methanol",
+ "note": "The loss of the air separation unit is a separate item.",
+ "scenarios": {
+  "S0": {
+   "nodes": [
+    "Air separation",
+    "Coal",
+    "Exergy loss",
+    "Gasification and shift",
+    "Grid electricity",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "chemical exergy of coal",
+     "value": 35.55361
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Air separation",
+     "flow": "electricity",
+     "value": 0.8921
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Gasification and shift",
+     "flow": "electricity",
+     "value": 0.74568
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Rectisol",
+     "flow": "electricity",
+     "value": 0.87897
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.44049
+    },
+    {
+     "source": "Air separation",
+     "target": "Gasification and shift",
+     "flow": "oxygen",
+     "value": 0.11825
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol",
+     "flow": "syngas",
+     "value": 25.88935
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 24.78969
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Air separation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.77385
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 10.5282
+    },
+    {
+     "source": "Rectisol",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 1.97863
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.82209
+    }
+   ]
+  },
+  "S0+CCS": {
+   "nodes": [
+    "Air separation",
+    "CO2 storage",
+    "Coal",
+    "Exergy loss",
+    "Gasification and shift",
+    "Grid electricity",
+    "Methanol",
+    "Rectisol and CO2 capture",
+    "Synthesis and distillation"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "chemical exergy of coal",
+     "value": 35.55361
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Air separation",
+     "flow": "electricity",
+     "value": 0.95519
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Gasification and shift",
+     "flow": "electricity",
+     "value": 0.72633
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Rectisol and CO2 capture",
+     "flow": "electricity",
+     "value": 2.12368
+    },
+    {
+     "source": "Grid electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.43478
+    },
+    {
+     "source": "Air separation",
+     "target": "Gasification and shift",
+     "flow": "oxygen",
+     "value": 0.11825
+    },
+    {
+     "source": "Air separation",
+     "target": "Rectisol and CO2 capture",
+     "flow": "oxygen",
+     "value": 0.00836
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol and CO2 capture",
+     "flow": "syngas",
+     "value": 25.88935
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 24.78969
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "CO2 storage",
+     "flow": "CO2 stored",
+     "value": 1.23624
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Air separation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.82857
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 10.50885
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 1.99546
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.81638
+    }
+   ]
+  },
+  "S1": {
+   "nodes": [
+    "Air separation",
+    "Coal",
+    "Exergy loss",
+    "Gasification and shift",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification and shift",
+     "flow": "chemical exergy of coal",
+     "value": 35.55361
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Air separation",
+     "flow": "electricity",
+     "value": 0.8921
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification and shift",
+     "flow": "electricity",
+     "value": 0.74568
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol",
+     "flow": "electricity",
+     "value": 0.87897
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.44049
+    },
+    {
+     "source": "Air separation",
+     "target": "Gasification and shift",
+     "flow": "oxygen",
+     "value": 0.11825
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Rectisol",
+     "flow": "syngas",
+     "value": 25.88935
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 24.78969
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Air separation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.77385
+    },
+    {
+     "source": "Gasification and shift",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 10.5282
+    },
+    {
+     "source": "Rectisol",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 1.97863
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.82209
+    }
+   ]
+  },
+  "S2": {
+   "nodes": [
+    "Air separation",
+    "Coal",
+    "Electrolyzer",
+    "Exergy loss",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "chemical exergy of coal",
+     "value": 18.55283
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Air separation",
+     "flow": "electricity",
+     "value": 0.46555
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification",
+     "flow": "electricity",
+     "value": 0.53948
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol",
+     "flow": "electricity",
+     "value": 0.34655
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.47906
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Electrolyzer",
+     "flow": "electricity",
+     "value": 18.29372
+    },
+    {
+     "source": "Air separation",
+     "target": "Gasification",
+     "flow": "oxygen",
+     "value": 0.06171
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Synthesis and distillation",
+     "flow": "hydrogen",
+     "value": 10.70431
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "syngas",
+     "value": 13.77823
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 13.57198
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Air separation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.40384
+    },
+    {
+     "source": "Gasification",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 5.37579
+    },
+    {
+     "source": "Rectisol",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.55279
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.34726
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 7.58941
+    }
+   ]
+  },
+  "S3": {
+   "nodes": [
+    "Coal",
+    "Electrolyzer",
+    "Exergy loss",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "chemical exergy of coal",
+     "value": 18.55283
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification",
+     "flow": "electricity",
+     "value": 0.41464
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol",
+     "flow": "electricity",
+     "value": 0.34735
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.48016
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Electrolyzer",
+     "flow": "electricity",
+     "value": 18.29372
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Gasification",
+     "flow": "oxygen",
+     "value": 0.06171
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Synthesis and distillation",
+     "flow": "hydrogen",
+     "value": 10.70431
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "syngas",
+     "value": 13.77823
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 13.57198
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Gasification",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 5.25095
+    },
+    {
+     "source": "Rectisol",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.55359
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.34837
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 7.5277
+    }
+   ]
+  },
+  "S4": {
+   "nodes": [
+    "Coal",
+    "Electrolyzer",
+    "Exergy loss",
+    "Gasification",
+    "Methanol",
+    "Rectisol",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "chemical exergy of coal",
+     "value": 17.98143
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification",
+     "flow": "electricity",
+     "value": 0.39557
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol",
+     "flow": "electricity",
+     "value": 0.35972
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.56544
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Electrolyzer",
+     "flow": "electricity",
+     "value": 19.52196
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Gasification",
+     "flow": "oxygen",
+     "value": 0.0587
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Synthesis and distillation",
+     "flow": "hydrogen",
+     "value": 11.423
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol",
+     "flow": "syngas",
+     "value": 13.10842
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 12.91006
+    },
+    {
+     "source": "Rectisol",
+     "target": "Synthesis and distillation",
+     "flow": "CO2 reused",
+     "value": 0.05237
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Gasification",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 5.32728
+    },
+    {
+     "source": "Rectisol",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.50571
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.54277
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 8.04026
+    }
+   ]
+  },
+  "S5": {
+   "nodes": [
+    "CO2 storage",
+    "Coal",
+    "Electrolyzer",
+    "Exergy loss",
+    "Gasification",
+    "Methanol",
+    "Rectisol and CO2 capture",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "chemical exergy of coal",
+     "value": 18.12141
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification",
+     "flow": "electricity",
+     "value": 0.81465
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol and CO2 capture",
+     "flow": "electricity",
+     "value": 0.54997
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.45526
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Electrolyzer",
+     "flow": "electricity",
+     "value": 18.29372
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Gasification",
+     "flow": "oxygen",
+     "value": 0.06171
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Rectisol and CO2 capture",
+     "flow": "oxygen",
+     "value": 0.00572
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Synthesis and distillation",
+     "flow": "hydrogen",
+     "value": 10.70431
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol and CO2 capture",
+     "flow": "syngas",
+     "value": 13.77521
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 13.57198
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "CO2 storage",
+     "flow": "CO2 stored",
+     "value": 0.17794
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Gasification",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 5.22256
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.58098
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.32346
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 7.52198
+    }
+   ]
+  },
+  "S6": {
+   "nodes": [
+    "CO2 storage",
+    "Coal",
+    "Electrolyzer",
+    "Exergy loss",
+    "Gasification",
+    "Methanol",
+    "Rectisol and CO2 capture",
+    "Synthesis and distillation",
+    "Wind and PV electricity"
+   ],
+   "links": [
+    {
+     "source": "Coal",
+     "target": "Gasification",
+     "flow": "chemical exergy of coal",
+     "value": 17.57106
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Gasification",
+     "flow": "electricity",
+     "value": 0.78728
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Rectisol and CO2 capture",
+     "flow": "electricity",
+     "value": 0.48731
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Synthesis and distillation",
+     "flow": "electricity",
+     "value": 0.53901
+    },
+    {
+     "source": "Wind and PV electricity",
+     "target": "Electrolyzer",
+     "flow": "electricity",
+     "value": 19.52196
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Gasification",
+     "flow": "oxygen",
+     "value": 0.0587
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Rectisol and CO2 capture",
+     "flow": "oxygen",
+     "value": 0.00692
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Synthesis and distillation",
+     "flow": "hydrogen",
+     "value": 11.423
+    },
+    {
+     "source": "Gasification",
+     "target": "Rectisol and CO2 capture",
+     "flow": "syngas",
+     "value": 13.10556
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Synthesis and distillation",
+     "flow": "clean syngas",
+     "value": 12.91006
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Synthesis and distillation",
+     "flow": "CO2 reused",
+     "value": 0.05237
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "CO2 storage",
+     "flow": "CO2 stored",
+     "value": 0.12103
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Methanol",
+     "flow": "methanol",
+     "value": 22.40809
+    },
+    {
+     "source": "Gasification",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 5.31149
+    },
+    {
+     "source": "Rectisol and CO2 capture",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 0.51632
+    },
+    {
+     "source": "Synthesis and distillation",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 2.51635
+    },
+    {
+     "source": "Electrolyzer",
+     "target": "Exergy loss",
+     "flow": "loss",
+     "value": 8.03335
+    }
+   ]
+  }
+ }
+}

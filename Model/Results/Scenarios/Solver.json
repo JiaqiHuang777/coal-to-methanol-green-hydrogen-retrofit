@@ -1,0 +1,100 @@
+{
+ "S0": {},
+ "S0+CCS": {},
+ "S1": {
+  "first_step": {
+   "objective_CNY_per_a": 393775853.6229769,
+   "seconds": 67.1,
+   "variables": 35043,
+   "constraints": 61320,
+   "largest_violation": 1.6484591469634324e-12
+  },
+  "second_step": {
+   "objective_CNY_per_a": 393775853.6229769,
+   "seconds": 1.7,
+   "variables": 35043,
+   "constraints": 61320,
+   "largest_violation": 2.460254222569347e-12
+  }
+ },
+ "S2": {
+  "first_step": {
+   "objective_CNY_per_a": 1599095100.3964844,
+   "seconds": 597.1,
+   "variables": 70086,
+   "constraints": 122640,
+   "largest_violation": 2.474826032994315e-08
+  },
+  "second_step": {
+   "objective_CNY_per_a": 1590391104.811842,
+   "seconds": 11.1,
+   "variables": 70086,
+   "constraints": 140160,
+   "largest_violation": 1.1550582712516189e-10
+  }
+ },
+ "S3": {
+  "first_step": {
+   "objective_CNY_per_a": 1548664618.7313616,
+   "seconds": 1822.6,
+   "variables": 113890,
+   "constraints": 227395,
+   "largest_violation": 1.1589220321184257e-06
+  },
+  "second_step": {
+   "objective_CNY_per_a": 1539407893.6097655,
+   "seconds": 650.5,
+   "variables": 113890,
+   "constraints": 244915,
+   "largest_violation": 1.7740489965945017e-07
+  }
+ },
+ "S4": {
+  "first_step": {
+   "objective_CNY_per_a": 1735010315.2853994,
+   "seconds": 2455.9,
+   "variables": 113890,
+   "constraints": 227395,
+   "largest_violation": 3.496049885143293e-07
+  },
+  "second_step": {
+   "objective_CNY_per_a": 1725209212.4526768,
+   "seconds": 532.6,
+   "variables": 113890,
+   "constraints": 244915,
+   "largest_violation": 4.542198439594358e-07
+  }
+ },
+ "S5": {
+  "first_step": {
+   "objective_CNY_per_a": 1612618028.9654362,
+   "seconds": 1845.0,
+   "variables": 113890,
+   "constraints": 227395,
+   "largest_violation": 4.7554885895806365e-07
+  },
+  "second_step": {
+   "objective_CNY_per_a": 1603640293.1441026,
+   "seconds": 871.7,
+   "variables": 113890,
+   "constraints": 244915,
+   "largest_violation": 2.752667569438927e-07
+  }
+ },
+ "S6": {
+  "first_step": {
+   "objective_CNY_per_a": 1793041602.7382867,
+   "seconds": 1678.4,
+   "variables": 113890,
+   "constraints": 227395,
+   "largest_violation": 1.9129856809740886e-08
+  },
+  "second_step": {
+   "objective_CNY_per_a": 1783078836.2352042,
+   "seconds": 761.6,
+   "variables": 113890,
+   "constraints": 244915,
+   "largest_violation": 1.7238562577404082e-07
+  }
+ }
+}

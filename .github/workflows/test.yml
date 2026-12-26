@@ -1,0 +1,20 @@
+name: test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python Model/Methanol_MILP.py --check
+      - run: python Model/Methanol_MILP.py --scenario S1
+      - run: python Plotting/Output_Cost_Emissions.py --dpi 150

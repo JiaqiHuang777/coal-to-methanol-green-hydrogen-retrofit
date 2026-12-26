@@ -1,0 +1,98 @@
+group,scenario,LCOM_CNY_per_t,carbon_intensity_t_per_t
+Scenarios,S0,2533.9378,2.540339
+Scenarios,S0+CCS,2977.6631,1.134599
+Scenarios,S1,3211.7222,1.826962
+Scenarios,S2,3478.7054,0.296567
+Scenarios,S3,3388.4751,0.296567
+Scenarios,S4,3511.197,0.243863
+Scenarios,S5,3505.308,0.011501
+Scenarios,S6,3604.1554,0.039171
+Feed_Ratio,CH_1.00,3006.5949,1.540704
+Feed_Ratio,CH_0.80,2977.4712,1.315419
+Feed_Ratio,CH_0.52,3153.5341,0.837993
+Partial_Shift,S2 shift kept,3219.9846,0.837993
+Partial_Shift,S3 shift kept,3153.5341,0.837993
+Partial_Shift,S4 shift kept,3269.1706,0.717217
+Partial_Shift,S5 shift kept,3470.0515,0.025247
+Partial_Shift,S6 shift kept,3509.8246,0.040622
+Adjustment,Fixed,3054.6625,1.4
+Adjustment,Weekly,2878.2492,1.397707
+Adjustment,Hourly,2862.2152,1.397211
+CO2_Reuse,reuse 25%,3426.5878,0.29304
+CO2_Reuse,reuse 50%,3463.4724,0.294607
+CO2_Reuse,reuse 75%,3499.9927,0.295231
+CO2_Reuse,reuse 100%,3535.7264,0.294901
+Air_Separation,S3 gas tanks only,3457.5126,0.296567
+Air_Separation,"S3 part of the ASU, 8 t/h",3464.549,0.296567
+Air_Separation,"S3 part of the ASU, 15 t/h",3459.4289,0.296567
+Air_Separation,"S3 part of the ASU, optimal",3456.5612,0.296567
+Air_Separation,"S3 part of the ASU, 27 t/h",3461.0018,0.296567
+Air_Separation,"S3 part of the ASU, 33 t/h",3469.9882,0.296567
+Weather_Years,2015,3499.6601,0.308419
+Weather_Years,2016,3478.7008,0.296652
+Weather_Years,2017,3478.6528,0.296567
+Weather_Years,2018,3478.6547,0.296584
+Weather_Years,2019,3478.7038,0.296656
+Weather_Years,2020,3543.9502,0.334075
+Weather_Years,2021,3478.7577,0.29676
+Weather_Years,2022,3481.3853,0.300974
+Weather_Years,2023,3478.7144,0.296677
+Weather_Years,2024,3478.7389,0.296699
+Weather_Years,2025,3478.6453,0.296567
+Supplementary,S2 continuous,3477.3783,0.296567
+Supplementary,electrolyzer 1224 CNY/kW,3412.274,0.296567
+Supplementary,electrolyzer 1836 CNY/kW,3540.057,0.296567
+Supplementary,electrolyzer 2500 CNY/kW,3656.4752,0.296567
+Supplementary,coal 362 CNY/t,3391.3399,0.296567
+Supplementary,coal 562 CNY/t,3563.2792,0.296567
+Supplementary,discount rate 6%,3102.9581,0.296567
+Supplementary,discount rate 10%,3878.1048,0.296567
+Supplementary,hydrogen storage efficiency 99%,3487.8369,0.296567
+Supplementary,8000 h spread evenly,3527.5702,0.296567
+Supplementary,8400 h spread evenly,3500.1051,0.296567
+Supplementary,shutdown from 1 January,3761.4544,0.296567
+Supplementary,shutdown from 1 October,3380.4504,0.296567
+Supplementary,shutdown from 1 April,3761.4714,0.296567
+Supplementary,PV hours x 0.9,3579.4809,0.296567
+Supplementary,PV hours x 1.1,3387.2432,0.296567
+Supplementary,PV investment -20%,3299.8928,0.296567
+Supplementary,wind and PV investment -20%,3201.721,0.296567
+Supplementary,replacement cost 100%,3497.0721,0.296567
+Supplementary,wind and PV hours x 0.9,3639.358,0.296567
+Supplementary,wind and PV hours x 1.1,3346.5012,0.296567
+Supplementary,"wind 1856 h, PV 1419 h",3729.8781,0.296567
+Supplementary,wind investment -24.3%,3315.9364,0.296567
+Supplementary,wind hours x 0.9,3529.6535,0.296567
+Supplementary,wind hours x 1.1,3432.4669,0.296567
+Adjustment_Supplement,"hourly, limit 1.50",2940.1176112002972,1.500000002873232
+Adjustment_Supplement,"hourly, limit 1.25",2780.1767645467357,1.2500000026232037
+Adjustment_Supplement,"hourly, limit 1.00",2737.6703405622834,1.000000002373344
+Adjustment_Supplement,"hourly, limit 0.75",2727.679479212838,0.7500000021232378
+Adjustment_Supplement,"hourly, limit 0.50",2827.731981937938,0.5000000018732158
+Adjustment_Supplement,"weekly with ramp, limit 1.25",2831.978057860115,1.2500000026232452
+Adjustment_Supplement,"weekly with ramp, limit 1.00",2807.303140337144,1.0000000023732645
+Adjustment_Supplement,"weekly with ramp, limit 0.75",2815.1103310630874,0.7500000021233997
+Adjustment_Supplement,"weekly, limit 1.25",2817.1669772253226,1.250000002623142
+Adjustment_Supplement,"weekly, limit 1.00",2799.2804001668524,1.0000000023730806
+Adjustment_Supplement,"weekly, limit 0.75",2808.6481756788803,0.7500000021231438
+Adjustment_Supplement,"daily with ramp, limit 1.25",2802.242276630867,1.250000002623367
+Adjustment_Supplement,"daily with ramp, limit 1.00",2772.7615919985874,1.000000002373508
+Adjustment_Supplement,"daily with ramp, limit 0.75",2764.949473122899,0.7500000021234318
+Adjustment_Supplement,"daily, limit 1.25",2800.346348945452,1.2500000026234843
+Adjustment_Supplement,"daily, limit 1.00",2777.0643240575628,1.0000000023735163
+Adjustment_Supplement,"daily, limit 0.75",2754.247060891988,0.7500000021233869
+Adjustment_Supplement,"ramp 5%, limit 0.75",2737.332989527261,0.7500000021234104
+Adjustment_Supplement,"ramp 2%, limit 1.25",2790.1983772139515,1.250000002623468
+Adjustment_Supplement,"ramp 2%, limit 1.00",2769.8000979779313,1.0000000023735018
+Adjustment_Supplement,"ramp 2%, limit 0.75",2746.2420317920246,0.7500000021234364
+Adjustment_Supplement,"ramp 0.5%, limit 0.75",2770.312377685403,0.7500000021234566
+Adjustment_Supplement,"up to 30.8 kg/t, hourly, limit 1.40",2861.494381714432,1.4000000027732138
+Adjustment_Supplement,"up to 30.8 kg/t, hourly, limit 1.35",2857.8056243126066,1.3500000027240562
+Adjustment_Supplement,"up to 30.8 kg/t, weekly with ramp, limit 1.40",2878.1118383473377,1.4000000027735466
+Adjustment_Supplement,"up to 30.8 kg/t, weekly with ramp, limit 1.35",2866.825420790459,1.3500000027237593
+Adjustment_Supplement,"up to 30.8 kg/t, fixed, limit 1.40",3051.7289870815216,1.4000000027733628
+Adjustment_Supplement,"up to 30.8 kg/t, fixed, limit 1.35",3045.1283120267517,1.3500000027232852
+Adjustment_Supplement,fixed at 30.8 kg/t,3043.3280961692863,1.3112566574398878
+Grid_Connection,S1 with grid,2399.016367057332,2.109305702831857
+Grid_Connection,S2 with grid,3256.7120605541863,0.35748505745140735
+Grid_Connection,S2 with grid and sale,2895.009946285996,0.35093297477248875

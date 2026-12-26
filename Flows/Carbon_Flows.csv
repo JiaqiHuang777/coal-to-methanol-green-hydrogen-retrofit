@@ -1,0 +1,72 @@
+﻿scenario,source,target,flow,value (kg CO2e/t methanol)
+S0,Coal,Atmosphere,coal burned for drying and steam,74
+S0,Coal,Gasification and shift,carbon in coal,3126
+S0,Gasification and shift,Rectisol,carbon in syngas,3126
+S0,Rectisol,Synthesis and distillation,carbon in clean syngas,1551
+S0,Rectisol,Atmosphere,CO2 from Rectisol,1221
+S0,Rectisol,Atmosphere,Claus tail gas,354
+S0,Synthesis and distillation,Atmosphere,purge and fuel gas,178
+S0,Synthesis and distillation,Methanol,carbon in methanol,1373
+S0+CCS,Coal,Atmosphere,coal burned for drying and steam,74
+S0+CCS,Coal,Gasification and shift,carbon in coal,3126
+S0+CCS,Gasification and shift,Rectisol,carbon in syngas,3126
+S0+CCS,Rectisol,Synthesis and distillation,carbon in clean syngas,1551
+S0+CCS,Rectisol,CO2 capture and compression,CO2 from Rectisol,1221
+S0+CCS,Rectisol,CO2 capture and compression,Claus tail gas,354
+S0+CCS,Synthesis and distillation,CO2 capture and compression,purge and fuel gas,178
+S0+CCS,Synthesis and distillation,Methanol,carbon in methanol,1373
+S0+CCS,CO2 capture and compression,Geological storage,CO2 stored,1716
+S0+CCS,CO2 capture and compression,Atmosphere,capture vent,37
+S1,Coal,Atmosphere,coal burned for drying and steam,74
+S1,Coal,Gasification and shift,carbon in coal,3126
+S1,Gasification and shift,Rectisol,carbon in syngas,3126
+S1,Rectisol,Synthesis and distillation,carbon in clean syngas,1551
+S1,Rectisol,Atmosphere,CO2 from Rectisol,1221
+S1,Rectisol,Atmosphere,Claus tail gas,354
+S1,Synthesis and distillation,Atmosphere,purge and fuel gas,178
+S1,Synthesis and distillation,Methanol,carbon in methanol,1373
+S2,Coal,Atmosphere,coal burned for drying and steam,39
+S2,Coal,Gasification,carbon in coal,1631
+S2,Gasification,Rectisol,carbon in syngas,1631
+S2,Rectisol,Synthesis and distillation,carbon in clean syngas,1473
+S2,Rectisol,Atmosphere,CO2 from Rectisol,140
+S2,Rectisol,Atmosphere,Claus tail gas,18
+S2,Synthesis and distillation,Atmosphere,purge and fuel gas,100
+S2,Synthesis and distillation,Methanol,carbon in methanol,1373
+S3,Coal,Atmosphere,coal burned for drying and steam,39
+S3,Coal,Gasification,carbon in coal,1631
+S3,Gasification,Rectisol,carbon in syngas,1631
+S3,Rectisol,Synthesis and distillation,carbon in clean syngas,1473
+S3,Rectisol,Atmosphere,CO2 from Rectisol,140
+S3,Rectisol,Atmosphere,Claus tail gas,18
+S3,Synthesis and distillation,Atmosphere,purge and fuel gas,100
+S3,Synthesis and distillation,Methanol,carbon in methanol,1373
+S4,Coal,Atmosphere,coal burned for drying and steam,66
+S4,Coal,Gasification,carbon in coal,1552
+S4,Gasification,Rectisol,carbon in syngas,1552
+S4,Rectisol,Synthesis and distillation,carbon in clean syngas,1402
+S4,Rectisol,Synthesis and distillation,CO2 reused,116
+S4,Rectisol,Atmosphere,CO2 from Rectisol,17
+S4,Rectisol,Atmosphere,Claus tail gas,17
+S4,Synthesis and distillation,Atmosphere,purge and fuel gas,144
+S4,Synthesis and distillation,Methanol,carbon in methanol,1373
+S5,Coal,Gasification,carbon in coal,1631
+S5,Gasification,Rectisol,carbon in syngas,1631
+S5,Rectisol,Synthesis and distillation,carbon in clean syngas,1473
+S5,Rectisol,CO2 capture and compression,CO2 from Rectisol,140
+S5,Rectisol,CO2 capture and compression,Claus tail gas,18
+S5,Synthesis and distillation,CO2 capture and compression,purge and fuel gas,100
+S5,Synthesis and distillation,Methanol,carbon in methanol,1373
+S5,CO2 capture and compression,Geological storage,CO2 stored,247
+S5,CO2 capture and compression,Atmosphere,capture vent,12
+S6,Coal,Atmosphere,coal burned for drying and steam,29
+S6,Coal,Gasification,carbon in coal,1552
+S6,Gasification,Rectisol,carbon in syngas,1552
+S6,Rectisol,Synthesis and distillation,carbon in clean syngas,1402
+S6,Rectisol,Synthesis and distillation,CO2 reused,116
+S6,Rectisol,CO2 capture and compression,CO2 from Rectisol,17
+S6,Rectisol,CO2 capture and compression,Claus tail gas,17
+S6,Synthesis and distillation,CO2 capture and compression,purge and fuel gas,144
+S6,Synthesis and distillation,Methanol,carbon in methanol,1373
+S6,CO2 capture and compression,Geological storage,CO2 stored,168
+S6,CO2 capture and compression,Atmosphere,capture vent,10

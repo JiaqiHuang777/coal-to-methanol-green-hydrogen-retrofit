@@ -1,4 +1,4 @@
-"""Energy, emissions, and water per year and per tonne, and a comparison of six indicators."""
+"""Fig. 6. Energy, emissions, and water per year and per tonne, and a comparison of six indicators."""
 
 from plotlib import *
 
@@ -11,7 +11,7 @@ WAT = [
     ("c_syn", "Cooling: synthesis, distillation", PAL["wind"]),
     ("c_cap", "Cooling: CO$_2$ capture", PAL["ccs"]),
 ]
-WET = ("electrolyser_wet", "Cooling: electrolyzer (water)", "#8FD3C1")
+WET = ("electrolyser_wet", "Cooling: electrolyser (water)", "#8FD3C1")
 ELE = [
     ("use_plant", "Process units", PAL["coal"]),
     ("use_asu", "Air separation", ASU),

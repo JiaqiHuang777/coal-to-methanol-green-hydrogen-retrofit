@@ -1,4 +1,4 @@
-"""Hourly adjustment of the coal-to-hydrogen ratio at different limits of the carbon intensity."""
+"""Fig. S7. Hourly adjustment of the coal-to-hydrogen ratio at different limits of the carbon intensity."""
 
 from si_common import *
 
@@ -37,7 +37,7 @@ def draw():
         ax.set_xticks(range(6), [l for l, _ in K])
         ax.set_xlim(-0.6, 5.6)
         ax.set_xlabel(TCAP)
-    inside(c, [P_(PAL["wind"], "Wind"), P_(PAL["pv"], "PV"), P_(PAL["h2"], "Electrolyzer")], "upper left", 1)
+    inside(c, [P_(PAL["wind"], "Wind"), P_(PAL["pv"], "PV"), P_(PAL["h2"], "Electrolyser")], "upper left", 1)
     centred(fig, patches(C6), 6, v(7.0), columnspacing=1.2)
     for ax, l in ((a, "a"), (b, "b"), (c, "c")):
         panel(ax, l, dx=-34)

@@ -1,4 +1,4 @@
-"""Change in methanol cost for a 40% change of single parameters, and distribution of the cost."""
+"""Fig. 8. Change in methanol cost for a 40% change of single parameters, and distribution of the cost."""
 
 from matplotlib.colors import LinearSegmentedColormap
 from plotlib import *
@@ -9,7 +9,7 @@ VC = dict(
 PAR = [
     ("pv", "PV\ninvestment"),
     ("wind", "Wind\ninvestment"),
-    ("el", "Electrolyzer\ninvestment"),
+    ("el", "Electrolyser\ninvestment"),
     ("store", "Storage &\nbattery"),
     ("coal", "Coal\nprice"),
     ("power", "Electricity\nprice"),

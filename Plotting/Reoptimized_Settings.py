@@ -1,4 +1,4 @@
-"""Change in the cost of S2 for changed settings, and break-even carbon prices of S6."""
+"""Fig. S9. Change in the cost of S2 for changed settings, and break-even carbon prices of S6."""
 
 from si_common import *
 
@@ -15,7 +15,7 @@ def draw():
     G = [
         ("Discount rate\n6%/10%", "dr_06", "dr_10"),
         ("Wind & PV\ninvestment\n−20%", "re_080", None),
-        (f"Electrolyzer\n{C('1224/2500', '170/348')}\n{CUR}/kW", "alk_1224", "alk_2500"),
+        (f"Electrolyser\n{C('1224/2500', '170/348')}\n{CUR}/kW", "alk_1224", "alk_2500"),
         ("Wind & PV\nfull-load hours\n±10%", "res_090", "res_110"),
         ("PV full-load\nhours ±10%", "pres_090", "pres_110"),
         ("Wind full-load\nhours ±10%", "wres_090", "wres_110"),
@@ -61,7 +61,7 @@ def draw():
         fig,
         [
             P_(co, l)
-            for co, l in zip(cols, ("Base investment", "Wind, PV, electrolyzer & storage −10%", "−20%", "−30%"))
+            for co, l in zip(cols, ("Base investment", "Wind, PV, electrolyser & storage −10%", "−20%", "−30%"))
         ],
         4,
         v(5.5),

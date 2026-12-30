@@ -1,7 +1,7 @@
 # Coal-to-methanol retrofit with electrolytic green hydrogen and oxygen
 
 Annual capacity and dispatch model, input data and plotting scripts for the study
-*Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potential for near-zero emissions, output expansion, and water saving*.
+*Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potential for plant-level near-zero emissions, output expansion, and per-tonne water saving*.
 
 | Folder | Content |
 |---|---|
@@ -18,6 +18,8 @@ pip install -r requirements.txt
 ```
 
 ## Model
+
+The main off-grid cases use a two-stage procedure: a continuous LP followed by rounding to 5 MW electrolyser modules where applicable and a second solve with fixed hourly module counts and battery modes. [Supplementary_Checks/](Supplementary_Checks/) contains the single-stage joint MILP comparison (SI Table S2a), the 2020–2025 weather stress test (2020–2024 out of sample, 2025 as the design year, Table S11a), and the S1+CCS and electric-boiler comparisons (Table S17a).
 
 ```
 cd Model
@@ -76,7 +78,7 @@ Data tables in `Plotting/Data`:
 | `CI`; `direct`, `power` in `scenarios.csv` | carbon intensity; its direct part and its part from purchased electricity (t CO2e/t) |
 | `AC`, `pc_vs_S0C` | average abatement cost relative to S0, break-even carbon price with S0+CCS (CNY/t CO2e) |
 | `base`, `shift`, `asu`, `coal`, `power`, `carbon`, `re`, `bat`, `h2`, `ccs` | cost of other process units, shift, air separation, coal, purchased electricity, carbon, wind and PV, battery, electrolysis and storage, CO2 capture and storage (CNY/t) |
-| `W`, `PV`, `E`, `B` | wind, PV and electrolyzer capacity (MW), battery (MWh) |
+| `W`, `PV`, `E`, `B` | wind, PV and electrolyser capacity (MW), battery (MWh) |
 | `tank`, `o2tank`, `lox_X` | working gas of the hydrogen and oxygen tanks, content of the liquid-oxygen tank (t) |
 | `cicap_x` | hourly adjustment, limit of the carbon intensity x/100 |
 | `flexr`, `flexq` | ramp limit in % and in 0.1% per hour |

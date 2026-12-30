@@ -1,4 +1,4 @@
-"""Capacities, process-unit loads, storage, and initial investment."""
+"""Fig. 5. Capacities, process-unit loads, storage, and initial investment."""
 
 from plotlib import *
 
@@ -18,7 +18,7 @@ IV = [
     ("ccs", "CO$_2$ capture", PAL["ccs"]),
     ("wind", "Wind", PAL["wind"]),
     ("pv", "PV", PAL["pv"]),
-    ("el", "Electrolyzer", PAL["h2"]),
+    ("el", "Electrolyser", PAL["h2"]),
     ("battery", "Battery", PAL["bat"]),
     ("store", "H$_2$/O$_2$ storage & compression", PAL["store"]),
 ]
@@ -73,7 +73,7 @@ def draw():
         d.text(i, t + 250 * KI, f"{t:.{C(1, 0)}f}", ha="center", va="bottom", fontsize=FT)
     yt(a, 0, 3000, 1000, top=3700)
     a.set_ylabel("Capacity (MW)")
-    inside(a, [P_(PAL["wind"], "Wind"), P_(PAL["pv"], "PV"), P_(PAL["h2"], "Electrolyzer")], "upper left", 3)
+    inside(a, [P_(PAL["wind"], "Wind"), P_(PAL["pv"], "PV"), P_(PAL["h2"], "Electrolyser")], "upper left", 3)
     yt(b, 0, 200, 50, top=270)
     b.set_ylabel("Unit capacity in service (% of S0)")
     inside(

@@ -3,6 +3,8 @@
 Annual capacity and dispatch model, input data and plotting scripts for the study
 *Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potential for plant-level near-zero emissions, output expansion, and per-tonne water saving*.
 
+[Supplementary Information (PDF, 79 pages)](Supplementary_Information.pdf) includes the additional equations, parameter tables, further results, process model validation and Aspen Plus stream tables.
+
 | Folder | Content |
 |---|---|
 | `Model` | capacity and hourly-dispatch model (Python), inputs, case scripts and results of the scenarios |

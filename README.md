@@ -64,12 +64,12 @@ Scripts 02, 03, 08 and 09 start from the results of `01_Scenarios`; the delivere
 
 ```
 cd Plotting
-python Output_Cost_Emissions.py --currency USD --dpi 600
+python Output_Cost_Emissions.py --dpi 600
 ```
 
-The model and reference cost tables use CNY. The main text and its figures report monetary results in USD at 7.18 CNY per USD. The Supplementary Information reports costs in CNY.
+The model, the reference cost tables, the main text with its figures, and the Supplementary Information report costs in CNY. USD values are converted at 7.18 CNY per USD.
 
-Use `--currency USD` for the main-text figures and `--currency CNY` (the default) for supplementary figures. The example above produces Figure 4. Each script writes one figure as PDF, SVG, PNG and TIFF to `Plotting/Output`. The figures use Arial or, if it is not installed, Liberation Sans.
+The figures are drawn in CNY by default, as in the article; `--currency USD` draws them in USD. The example above produces Figure 4. Each script writes one figure as PDF, SVG, PNG and TIFF to `Plotting/Output`. The figures use Arial or, if it is not installed, Liberation Sans.
 
 Data tables in `Plotting/Data`:
 

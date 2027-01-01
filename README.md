@@ -3,12 +3,11 @@
 Annual capacity and dispatch model, input data and plotting scripts for the study
 *Retrofit of coal-to-methanol processes using electrolytic green hydrogen and oxygen: potential for plant-level near-zero emissions, output expansion, and per-tonne water saving*.
 
-[Supplementary Information (PDF, 79 pages)](Supplementary_Information.pdf) includes the additional equations, parameter tables, further results, process model validation and Aspen Plus stream tables.
-
 | Folder | Content |
 |---|---|
 | `Model` | capacity and hourly-dispatch model (Python), inputs, case scripts and results of the scenarios |
 | `Plotting` | scripts and data tables of the result figures |
+| `Supplementary_Checks` | verification scripts and summary tables for Tables S2a, S11a and S17a |
 | `Flows` | exergy flows (GJ/t methanol) and carbon flows (kg CO2e/t methanol) |
 
 ## Installation
@@ -65,10 +64,12 @@ Scripts 02, 03, 08 and 09 start from the results of `01_Scenarios`; the delivere
 
 ```
 cd Plotting
-python Output_Cost_Emissions.py --dpi 300
+python Output_Cost_Emissions.py --currency USD --dpi 600
 ```
 
-Each script writes one figure as PDF, SVG, PNG and TIFF to `Plotting/Output`. `--currency USD` converts costs at 7.18 CNY/USD. The figures use Arial or, if it is not installed, Liberation Sans.
+The model and reference cost tables use CNY. The main text and its figures report monetary results in USD at 7.18 CNY per USD. The Supplementary Information reports costs in CNY.
+
+Use `--currency USD` for the main-text figures and `--currency CNY` (the default) for supplementary figures. The example above produces Figure 4. Each script writes one figure as PDF, SVG, PNG and TIFF to `Plotting/Output`. The figures use Arial or, if it is not installed, Liberation Sans.
 
 Data tables in `Plotting/Data`:
 

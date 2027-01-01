@@ -94,7 +94,7 @@ def run(tag, seconds, gap):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scenario", choices=["S1", "S1CCS", "S2", "S3", "S4", "S5", "S6"])
-    parser.add_argument("--seconds", type=float, default=2200)
+    parser.add_argument("--seconds", type=float, default=1800)
     parser.add_argument("--gap", type=float, default=0.001)
     args = parser.parse_args()
     print(json.dumps(run(args.scenario, args.seconds, args.gap), indent=2))

@@ -5,7 +5,7 @@ Install the root requirements and run these examples from the repository root. T
 ## Table S2a — joint optimisation
 
 ```sh
-python Supplementary_Checks/joint_milp.py S2 --seconds 2200 --gap 0.001
+python Supplementary_Checks/joint_milp.py S2 --seconds 1800 --gap 0.001
 ```
 
 Choose S1 through S6 or S1CCS. The time limit applies to the joint solve after a separate LP solve. A year has 8,760 hours. S1 and S1CCS have binary battery modes only. For S2–S6 the solver also selects installed and operating 5 MW modules, with 2–5 MW per operating module. The published schedule supplies starting values. All integer choices remain free.
